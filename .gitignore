@@ -1,0 +1,13 @@
+# Laboratórios locais de permissões
+/testes/permissoes/
+/testes/lab_diretorio/
+
+# Configurações locais do editor
+/.vscode/
+
+# Arquivos temporários
+*.tmp
+*.log
+
+# Metadados do Windows
+*Zone.Identifier

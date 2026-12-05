@@ -1,0 +1,6 @@
+root:x:0:0:Root:/root:/bin/bash
+sistema:x:999:999:Sistema:/nonexistent:/usr/sbin/nologin
+usuario:x:1000:1000:Usuario:/home/usuario:/bin/bash
+limite:x:59999:59999:Limite:/home/limite:/bin/bash
+desconhecido:x:60000:60000:Desconhecido:/nonexistent:/usr/sbin/nologin
+nobody:x:65534:65534:Nobody:/nonexistent:/usr/sbin/nologin

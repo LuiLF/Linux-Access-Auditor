@@ -1,0 +1,6 @@
+root:x:0:
+adm:x:4:usuario
+disk:x:6:
+sudo:x:27:usuario
+docker:x:998:usuario
+comum:x:1000:

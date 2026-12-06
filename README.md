@@ -165,7 +165,7 @@ Os procedimentos e resultados esperados estão disponíveis na [documentação d
 
 ## Status do projeto
 
-Versão 1.0.0 — Desenvolvimento concluído.
+Versão 1.0 — Desenvolvimento concluído.
 
 Projeto de finalidade educacional, voltado à aplicação prática de fundamentos de Linux, infraestrutura e segurança da informação.
 
